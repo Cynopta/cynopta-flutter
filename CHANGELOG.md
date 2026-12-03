@@ -5,7 +5,8 @@
   wake-ups, remote configuration, downloadable code or profiling collectors, and nothing in device backups; its
   README's "Privacy and App Review" section has the App Privacy answers and a Notes-for-Review paragraph.
 * The Dart API is the same on Android and iOS.
-* On iOS, declare `cynopta.json` as a Flutter asset.
+* On iOS, put the iOS `cynopta.json` (for the iOS bundle ID) in `assets/` and declare it as a Flutter asset; Android's
+  stays at the project root. iOS needs Flutter 3.41+ with Swift Package Manager on.
 
 ## 1.0.29
 
