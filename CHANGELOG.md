@@ -7,6 +7,30 @@
 * The Dart API is the same on Android and iOS.
 * On iOS, declare `cynopta.json` as a Flutter asset.
 
+## 1.0.29
+
+* Updated Cynopta Android SDK dependency to `1.0.29`.
+
+## 1.0.28
+
+* Updated Cynopta Android SDK dependency to `1.0.28`.
+
+## 1.0.27
+
+* Updated Cynopta Android SDK dependency to `1.0.27`.
+
+## 1.0.26
+
+* Updated Cynopta Android SDK dependency to `1.0.26`.
+
+## 1.0.25
+
+* Updated Cynopta Android SDK dependency to `1.0.25`.
+
+## 1.0.24
+
+* Updated Cynopta Android SDK dependency to `1.0.24`.
+
 ## 1.0.23
 
 * Updated Cynopta Android SDK dependency to `1.0.23`.

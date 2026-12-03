@@ -27,9 +27,9 @@ void main() {
       log.add(methodCall);
       switch (methodCall.method) {
         case 'getVersionName':
-          return '1.0.23';
+          return '1.0.29';
         case 'getVersionCode':
-          return 24;
+          return 30;
         case 'isStarted':
           return true;
         case 'isAuthorized':
@@ -138,8 +138,8 @@ void main() {
 
   test('lifecycle, reporting, license, and version methods forward as expected',
       () async {
-    expect(await Cynopta.getVersionName(), '1.0.23');
-    expect(await Cynopta.getVersionCode(), 24);
+    expect(await Cynopta.getVersionName(), '1.0.29');
+    expect(await Cynopta.getVersionCode(), 30);
     expect(await Cynopta.isStarted(), isTrue);
     expect(await Cynopta.isAuthorized(), isTrue);
 
@@ -218,7 +218,7 @@ void main() {
     });
 
     test('management calls go through the same channel', () async {
-      expect(await Cynopta.getVersionName(), '1.0.23');
+      expect(await Cynopta.getVersionName(), '1.0.29');
       expect(await Cynopta.isAuthorized(), isTrue);
       final lic = await Cynopta.getLicenseResult();
       expect(lic?.status, 'Authorized');
