@@ -15,7 +15,7 @@ let package = Package(
     ],
     dependencies: [
         .package(name: "FlutterFramework", path: "../FlutterFramework"),
-        .package(url: "https://github.com/Cynopta/ios-sdk-dist", exact: "1.0.27")
+        .package(url: "https://github.com/Cynopta/ios-sdk-dist", exact: "1.0.28")
     ],
     targets: [
         .target(
