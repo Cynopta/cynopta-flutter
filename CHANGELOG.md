@@ -1,3 +1,8 @@
+## Unreleased (ios branch)
+
+* iOS: Cynopta iOS SDK `1.0.32`. Each daily trust report now carries a `ReportID`, the same when it's resent, so
+  Cynopta's backend can drop duplicate deliveries.
+
 ## 1.0.31
 
 * Added iOS support with the Cynopta iOS SDK `1.0.31` (`github.com/Cynopta/ios-sdk-dist`), through Swift Package Manager only.
