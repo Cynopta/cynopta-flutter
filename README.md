@@ -7,17 +7,16 @@ Automatically pulls in the native Cynopta SDKs — Android (`com.github.Cynopta:
 ## Requirements
 
 - **Android:** Flutter 3.10 or later.
-- **iOS:** Flutter **3.41** or later (the plugin's Swift package depends on `FlutterFramework`), with **Swift Package Manager** turned on, and iOS 13.0 or later. Swift Package Manager is Flutter's default from 3.44; on 3.41-3.43 run `flutter config --enable-swift-package-manager`. The plugin's `pubspec.yaml` still accepts older Flutter versions so that Android-only apps aren't blocked; on those versions the iOS build fails.
+- **iOS:** Flutter **3.41** or later (the plugin's Swift package depends on `FlutterFramework`), with **Swift Package Manager** turned on, iOS 13.0 or later, and Xcode 26.4 or later. Swift Package Manager is Flutter's default from 3.44; on 3.41-3.43 run `flutter config --enable-swift-package-manager`. The plugin's `pubspec.yaml` still accepts older Flutter versions so that Android-only apps aren't blocked; on those versions the iOS build fails.
 
 ## Setup (3 Steps)
 
 ### 1. Add the Flutter Plugin
 
-<!-- TODO(Cynopta): replace RELEASE_TAG_WITH_IOS (both places below) with the first release tag that includes iOS. v1.0.29 and older tags are Android only. -->
-> **Placeholder:** `RELEASE_TAG_WITH_IOS` stands for the first `cynopta_flutter` release tag that includes iOS, which Cynopta hasn't published yet. Tags up to `v1.0.29` support Android only.
+> **iOS:** supported from `v1.0.31`; tags up to `v1.0.29` support Android only.
 
 ```bash
-flutter pub add cynopta_flutter --git-url=https://github.com/Cynopta/cynopta-flutter.git --git-ref=RELEASE_TAG_WITH_IOS
+flutter pub add cynopta_flutter --git-url=https://github.com/Cynopta/cynopta-flutter.git --git-ref=v1.0.31
 ```
 Or in `pubspec.yaml`:
 ```yaml
@@ -25,7 +24,7 @@ dependencies:
   cynopta_flutter:
     git:
       url: https://github.com/Cynopta/cynopta-flutter.git
-      ref: RELEASE_TAG_WITH_IOS
+      ref: v1.0.31
 ```
 
 ### 2. Android: Place Its `cynopta.json` in Your Flutter Project Root
@@ -62,7 +61,7 @@ flutter:
 ## iOS Details
 
 - **Swift Package Manager only:** the plugin supports iOS through Swift Package Manager (see [Requirements](#requirements)). Other plugins can keep using CocoaPods in the same app. If your app has Swift Package Manager turned off, the iOS build stops with "The following plugin(s) are only compatible with Swift Package Manager: cynopta_flutter"; turn it back on with `flutter config --enable-swift-package-manager`, or remove `enable-swift-package-manager: false` from your `pubspec.yaml` (see [Swift Package Manager for app developers](https://docs.flutter.dev/packages-and-plugins/swift-package-manager/for-app-developers)).
-- **SDK:** Cynopta iOS SDK 1.0.30, from [`Cynopta/ios-sdk-dist`](https://github.com/Cynopta/ios-sdk-dist); Xcode downloads it on the first build.
+- **SDK:** Cynopta iOS SDK 1.0.31, from [`Cynopta/ios-sdk-dist`](https://github.com/Cynopta/ios-sdk-dist); Xcode downloads it on the first build.
 - **App Store:** what the SDK reads and sends, the App Privacy answers and a paragraph for App Review's notes are in the ["Privacy and App Review" section](https://github.com/Cynopta/ios-sdk-dist#3-privacy-and-app-review) of `ios-sdk-dist`'s README.
 - **Startup:** the SDK starts itself when the app finishes launching, unless `cynopta.json` sets `"autoStart": false` or the app called `Cynopta.stop()` (then it waits for `Cynopta.start()`, across launches), as on Android.
 - **Permissions and background:** none requested; the SDK doesn't use location, runs only while the app does (no background tasks or wake-ups, so no `UIBackgroundModes` or `BGTaskSchedulerPermittedIdentifiers` entries), and keeps nothing in device backups.
