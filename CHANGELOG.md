@@ -1,7 +1,8 @@
-## Unreleased (ios branch)
+## 1.0.32
 
 * iOS: Cynopta iOS SDK `1.0.32`. Each daily trust report now carries a `ReportID`, the same when it's resent, so
   Cynopta's backend can drop duplicate deliveries.
+* Cynopta Android SDK dependency stays at `1.0.29`.
 
 ## 1.0.31
 

@@ -16,7 +16,7 @@ Automatically pulls in the native Cynopta SDKs — Android (`com.github.Cynopta:
 > **iOS:** supported from `v1.0.31`; tags up to `v1.0.29` support Android only.
 
 ```bash
-flutter pub add cynopta_flutter --git-url=https://github.com/Cynopta/cynopta-flutter.git --git-ref=v1.0.31
+flutter pub add cynopta_flutter --git-url=https://github.com/Cynopta/cynopta-flutter.git --git-ref=v1.0.32
 ```
 Or in `pubspec.yaml`:
 ```yaml
@@ -24,7 +24,7 @@ dependencies:
   cynopta_flutter:
     git:
       url: https://github.com/Cynopta/cynopta-flutter.git
-      ref: v1.0.31
+      ref: v1.0.32
 ```
 
 ### 2. Android: Place Its `cynopta.json` in Your Flutter Project Root
