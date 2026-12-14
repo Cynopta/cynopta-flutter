@@ -26,9 +26,9 @@ void main() {
       log.add(methodCall);
       switch (methodCall.method) {
         case 'getVersionName':
-          return '1.0.29';
+          return '1.0.30';
         case 'getVersionCode':
-          return 30;
+          return 31;
         case 'isStarted':
           return true;
         case 'isAuthorized':
@@ -137,8 +137,8 @@ void main() {
 
   test('lifecycle, reporting, license, and version methods forward as expected',
       () async {
-    expect(await Cynopta.getVersionName(), '1.0.29');
-    expect(await Cynopta.getVersionCode(), 30);
+    expect(await Cynopta.getVersionName(), '1.0.30');
+    expect(await Cynopta.getVersionCode(), 31);
     expect(await Cynopta.isStarted(), isTrue);
     expect(await Cynopta.isAuthorized(), isTrue);
 
