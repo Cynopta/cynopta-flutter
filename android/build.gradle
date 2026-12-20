@@ -1,5 +1,5 @@
 group = "com.cynopta.flutter"
-version = "1.0.30"
+version = "1.0.34"
 
 buildscript {
     repositories {
