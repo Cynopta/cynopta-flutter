@@ -2,7 +2,7 @@
 //  CynoptaFlutterPlugin.swift
 //  cynopta_flutter
 //
-//  Copyright © 2026 Cynopta Ltd. All rights reserved.
+//  Copyright © 2026 Cynopta Inc. All rights reserved.
 //
 
 import Flutter
