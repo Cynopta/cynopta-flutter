@@ -1,5 +1,5 @@
 group = "com.cynopta.flutter"
-version = "1.0.30"
+version = "1.0.35"
 
 buildscript {
     repositories {
@@ -71,5 +71,5 @@ tasks.matching { it.name.contains("Assets") }.configureEach {
 }
 
 dependencies {
-    api("com.github.Cynopta:android-sdk-dist:1.0.30")
+    api("com.github.Cynopta:android-sdk-dist:1.0.31")
 }
