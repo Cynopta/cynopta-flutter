@@ -22,6 +22,10 @@
   stays at the project root. iOS needs Flutter 3.41+ with Swift Package Manager on, iOS 13.0+ and Xcode 26.4+.
 * Cynopta Android SDK dependency stays at `1.0.29`.
 
+## 1.0.30
+
+* Updated Cynopta Android SDK dependency to `1.0.30`.
+
 ## 1.0.29
 
 * Updated Cynopta Android SDK dependency to `1.0.29`.
