@@ -9,6 +9,9 @@ import Flutter
 import UIKit
 import CynoptaAppKit
 
+@objc(CynoptaFlutterIntegrationMarker)
+public final class CynoptaFlutterIntegrationMarker: NSObject {}
+
 /// The iOS side of the `com.cynopta.sdk/trust` channel. As on Android, the SDK serves the channel (`CynoptaBridge`, the
 /// counterpart of Android's `CynoptaFlutterBridge`) and starts itself the way Android's does at launch
 /// (`Cynopta.autoStart()`); this class only connects the two. The SDK reads the license from the app's Flutter assets

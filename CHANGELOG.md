@@ -1,3 +1,8 @@
+## 1.0.35
+
+* Updated the Cynopta Android SDK to `1.0.31` and the Cynopta iOS SDK to `1.0.34`.
+* SDK reports identify this integration as Flutter on both platforms.
+
 ## 1.0.33
 
 * iOS: Cynopta iOS SDK `1.0.33`. Fewer false flags on real phones: narrower integrity checks, stronger evidence before
