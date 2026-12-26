@@ -28,10 +28,10 @@ void main() {
       switch (methodCall.method) {
         case 'getVersionName':
           return defaultTargetPlatform == TargetPlatform.iOS
-              ? '1.0.34'
-              : '1.0.31';
+              ? '1.0.35'
+              : '1.0.32';
         case 'getVersionCode':
-          return 32;
+          return 33;
         case 'isStarted':
           return true;
         case 'isAuthorized':
@@ -140,8 +140,8 @@ void main() {
 
   test('lifecycle, reporting, license, and version methods forward as expected',
       () async {
-    expect(await Cynopta.getVersionName(), '1.0.31');
-    expect(await Cynopta.getVersionCode(), 32);
+    expect(await Cynopta.getVersionName(), '1.0.32');
+    expect(await Cynopta.getVersionCode(), 33);
     expect(await Cynopta.isStarted(), isTrue);
     expect(await Cynopta.isAuthorized(), isTrue);
 
@@ -220,7 +220,7 @@ void main() {
     });
 
     test('management calls go through the same channel', () async {
-      expect(await Cynopta.getVersionName(), '1.0.34');
+      expect(await Cynopta.getVersionName(), '1.0.35');
       expect(await Cynopta.isAuthorized(), isTrue);
       final lic = await Cynopta.getLicenseResult();
       expect(lic?.status, 'Authorized');

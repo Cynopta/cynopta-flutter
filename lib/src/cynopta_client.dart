@@ -204,7 +204,7 @@ class Cynopta {
     }
   }
 
-  /// Returns the native Cynopta SDK version string (e.g. `"1.0.31"`).
+  /// Returns the native Cynopta SDK version string (e.g. `"1.0.32"`).
   static Future<String> getVersionName() async {
     if (!_isSupportedMobile) return '';
     try {
